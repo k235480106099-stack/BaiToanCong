@@ -32,15 +32,18 @@ Bài toán: **nhập hai số a và b, tính tổng a + b**. Ứng dụng gồm 
 
 **Screen1:**
 
-(CHÈN ẢNH: Designer Screen1)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/f5feb734-9876-4fc7-8a90-f9ae66552110" />
+
 
 **Screen2:**
 
-(CHÈN ẢNH: Designer Screen2)
+<img width="1917" height="1077" alt="image" src="https://github.com/user-attachments/assets/190e31c4-9f3a-4a92-bde5-0ae78a0fa72d" />
+
 
 **Screen3:**
 
-(CHÈN ẢNH: Designer Screen3)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/2fc7dc5b-bb70-4e4a-86bf-e927c231bd5f" />
+
 
 ### 2.2. Các block chính
 
@@ -50,11 +53,13 @@ Bài toán: **nhập hai số a và b, tính tổng a + b**. Ứng dụng gồm 
 
 **Blocks Screen1:**
 
-(CHÈN ẢNH: Blocks Screen1)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/42281ce4-54f9-4cad-92e2-ed2eea0bc7ec" />
+
 
 **Blocks Screen3:**
 
-(CHÈN ẢNH: Blocks Screen3)
+<img width="1907" height="1032" alt="image" src="https://github.com/user-attachments/assets/159dbf6b-19e6-4da7-9d8e-c3c00f51ccd8" />
+
 
 ## 3. Hướng dẫn cho người khác (3 bước)
 
@@ -72,11 +77,8 @@ Công cụ dễ dùng vì chỉ cần kéo thả và ghép khối, không cần 
 
 **File APK sau khi tải về:**
 
-(CHÈN ẢNH: khung tải file APK)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/495f6a41-38ff-4f5c-a9e4-84002bc04f41" />
 
-**Mã QR:**
-
-(CHÈN ẢNH: mã QR)
 
 ## 5. Cài đặt và chạy
 
@@ -88,35 +90,41 @@ Công cụ dễ dùng vì chỉ cần kéo thả và ghép khối, không cần 
 
 **Biểu tượng app sau khi cài:**
 
-(CHÈN ẢNH: app trong LDPlayer)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/69dddcd0-5cae-4fee-86d1-5af3058eeb1b" />
 
 **Màn hình 1:**
 
-(CHÈN ẢNH: màn hình 1 chạy trên máy ảo)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/05a9f79c-99b2-42c9-970d-e4d0e1aeb67c" />
+
 
 **Màn hình 2 (thông tin tác giả):**
 
-(CHÈN ẢNH: màn hình 2 chạy trên máy ảo)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bee5e437-1926-4391-adf1-60a59d14eea6" />
+
 
 **Màn hình 3 (nhập số và kết quả):**
 
-(CHÈN ẢNH: màn hình 3 chạy trên máy ảo)
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c128e126-cf9e-4425-bf74-5c0d245ccd00" />
 
-### 5.2. Điện thoại Android thật
-Tác giả không có điện thoại Android nên sử dụng máy ảo LDPlayer để thay thế. Trên điện thoại thật, copy APK sang máy (hoặc quét QR), bật cài đặt từ nguồn không xác định rồi cài.
 
 ## 6. Đánh giá
 
-- Ứng dụng chạy ổn định trên máy ảo, chuyển qua lại giữa 3 màn hình đúng.
-- Ví dụ kiểm thử: nhập 5 và 4, bấm "giải", kết quả `Tổng =9` (đúng).
-- Hạn chế: chữ "Tổng =" và kết quả dính nhau do thiếu dấu cách; chưa kiểm tra trường hợp để trống ô nhập.
-- Hướng cải thiện: thêm dấu cách, thông báo khi nhập thiếu, mở rộng thêm phép trừ, nhân, chia.
+| STT | Nội dung kiểm tra | Kết quả | Nhận xét |
+|---|---|---|---|
+| 1 | Chuyển giữa 3 màn hình (Screen1, Screen2, Screen3) | Đạt | Các nút mở và quay lại hoạt động đúng |
+| 2 | Hiển thị thông tin tác giả (Screen2) | Đạt | Hiện đủ họ tên, MSSV, lớp, trường |
+| 3 | Tính tổng hai số (nhập 5 và 4, bấm "giải") | Đạt | Kết quả `Tổng =9` (đúng) |
+| 4 | Ô nhập chỉ nhận số | Đạt | Đã bật NumbersOnly cho hai ô nhập |
+| 5 | Hiển thị kết quả | Đạt | Kết quả hiện đúng trên Label |
+| 6 | Trường hợp để trống ô nhập | Không đạt | Nhập số a, để trống số b rồi bấm "giải" thì app báo lỗi `Bad arguments to +` và dừng |
 
+**Hướng cải thiện:** kiểm tra ô nhập trống trước khi tính và hiện thông báo "Vui lòng nhập đủ hai số"; mở rộng thêm phép trừ, nhân, chia.
+
+**Hướng cải thiện:** thêm dấu cách sau chữ "Tổng =", thông báo khi nhập thiếu số, mở rộng thêm phép trừ, nhân, chia.
 ## 7. Cấu trúc repo
 
 ```
 BaiToanCong/
 ├── README.md
-├── BaiToanCong.aia   (file nguồn MIT App Inventor)
 └── BaiToanCong.apk   (file cài đặt Android)
 ```
